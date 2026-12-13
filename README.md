@@ -406,6 +406,9 @@ Kyle Cranmer, Juan Pavez, Gilles Louppe
 
 ## Cosmology, Astrophysics, and Astronomy
 
+- **Simulation-based inference for gravitational-wave cosmology: parameter reconstruction of a first-order electroweak phase transition** [[arXiv]](https://arxiv.org/abs/2611.25036)  
+  Thomas Biekötter, Andrii Dashko, Kateryna Radchenko
+
 - **Neural Posterior Estimation with Autoregressive Tiling for Detecting Objects in Astronomical Images** [[arXiv]](https://arxiv.org/abs/2510.03074)
   Jeffrey Regier
 
@@ -821,6 +824,9 @@ Johann Brehmer, Siddharth Mishra-Sharma, Joeri Hermans, Gilles Louppe, Kyle Cran
 Justin Alsing, Tom Charnock, Stephen Feeney, Benjamin Wandelt
 
 ## Particle Physics
+
+- **Sequential SBI for Resonance Searches at the LHC** [[arXiv]](https://arxiv.org/abs/2610.30245)  
+  Henning Bahl, Ranit Das
 
 - **Machine Learning-Informed 3+1 Sterile Neutrino Global Fits using Posterior Density Estimation of Electron Disappearance Data** [[arXiv]](https://arxiv.org/abs/2512.05784)
   Joshua Villarreal, Julia Woodward, John Hardin, Janet Conrad
